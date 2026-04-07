@@ -205,7 +205,6 @@ User ─── Enrollment ─── Course ─── Category
 ## 👨‍💻 Contributors
 
 * **Akash**
-* (Your teammate name)
 
 ---
 
